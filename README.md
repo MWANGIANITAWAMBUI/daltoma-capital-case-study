@@ -1,45 +1,51 @@
-# Daltoma Capital AM — Private Investment Portal (Frontend)
+# Daltoma Capital AM: case study
 
-**Live demo:** [daltoma-capital-am.vercel.app](https://daltoma-capital-am.vercel.app/)
-**Role:** Frontend Engineer
-**Stack:** TypeScript, React/Next.js, CSS
+> White-label investor platform for alternative investment funds.
 
-> Note: this is a client project for Daltoma Capital AM, a private wealth management firm. The live demo uses placeholder client data throughout — no real investor information is shown. The platform is frontend-complete and currently awaiting backend integration.
+![Status](https://img.shields.io/badge/Status-Client%20platform-2dd4bf) ![Source](https://img.shields.io/badge/Source-private-64748b)
+
+| | |
+|---|---|
+| **Type** | Investment platform · Next.js |
+| **My role** | Developer · client delivery |
+| **Stack** | Next.js, TypeScript, Tailwind CSS, Vercel |
 
 ## Overview
 
-Daltoma Capital AM needed a private client portal where investors can log in, track their portfolio performance, manage deposits and withdrawals, and access KYC and account documents. I built the entire frontend: authentication screens, the investment dashboard, the deposit/withdraw flow, a documents center, and the client profile view.
+Designed and implemented a mobile-first digital investment platform that modernizes how alternative investment funds onboard, manage and communicate with investors, replacing paper-based processes with secure digital onboarding, portfolio management and document access.
 
-![Sign-in screen](screenshots/signin.png)
+## Problem
 
-## What I built
+Alternative investment funds often rely on manual onboarding, paper documentation and fragmented communication, which makes the investor experience slow and inefficient.
 
-- **Gated authentication** — a restricted sign-in screen for invited clients only, matching the private, invitation-only nature of the platform
-- **Portfolio overview** — a dashboard summarizing total invested, returns earned, and current portfolio value, with day/week/month performance toggles
+## Solution
 
-  ![Portfolio overview](screenshots/overview.png)
+A configurable investor platform with an investor dashboard, digital KYC document management, deposit and withdrawal workflows, invite-only onboarding, a secure document center and a white-label branding architecture, all mobile-first.
 
-- **Investment detail view** — a dedicated "My Investment" page showing active fund positions, capital invested vs. current value, and performance broken down by week, month, and since inception
+## Impact
 
-  ![My Investment page](screenshots/my-investment.png)
+Infrastructure that lets multiple investment funds launch branded investor portals from a shared codebase, reducing operational overhead while improving investor accessibility.
 
-- **Deposit & withdraw flow** — the transaction interface clients use to add or remove funds from their investment
-- **Document center** — a tabbed view for KYC verification certificates, agreements, and statements, each with view/download actions and a verification status badge
+## Screenshots
 
-  ![Documents page](screenshots/documents.png)
+| | |
+|---|---|
+| ![Investor dashboard (demo data only)](assets/01-investor-dashboard.png)<br>Investor dashboard (demo data only) | ![Invite-only onboarding](assets/02-onboarding.png)<br>Invite-only onboarding |
+| ![Document center (no real documents)](assets/03-document-center.png)<br>Document center (no real documents) |  |
 
-- **Client profile** — account details and verification status, with guidance to contact a relationship manager for changes
+## What I worked on
 
-  ![Client profile](screenshots/profile.png)
+- Investor dashboard
+- Digital KYC document management
+- Deposit and withdrawal workflows
+- Invite-only onboarding
+- Secure document center
+- White-label branding architecture and responsive mobile-first design
 
-## Technical challenges
+## Why there is no source code here
 
-**Deposit/withdraw flow logic.** Getting the deposit and withdraw interactions right required carefully managing form states, validation, and confirmation steps for financial transactions where a mistake has real consequences — even though this is a frontend built ahead of live backend processing, the flow needed to behave exactly as it will once real money moves through it, with no gaps to patch later.
+This is client work, so the source repository is private. This case study describes the work and the outcome without exposing source code, credentials or confidential client information.
 
-**Communicating invite-only access.** Because the platform is restricted to invited clients, I had to work through how to signal that clearly on the frontend without confusing or discouraging a legitimate visitor who hadn't received an invitation yet. That meant deciding what a non-invited visitor should see and do (a "Request Access" path rather than a dead end), and how directly to state the restriction on the sign-in screen itself, so the platform reads as exclusive and secure rather than broken or inaccessible.
+---
 
-**Matching the tone of a private financial product.** Unlike a consumer app, this platform needed to read as trustworthy and restrained — clear hierarchy between numbers that matter (portfolio value, returns) and secondary detail, consistent verification/status indicators (KYC Verified, Active, Verified documents) throughout, and no playful UI patterns that would undercut client confidence.
-
-## Status
-
-Frontend complete and deployed; backend integration in progress for live client data, real-time portfolio calculations, and transaction processing.
+Part of my portfolio: [https://anita-wambui-portfolio.vercel.app/](https://anita-wambui-portfolio.vercel.app/) · [GitHub profile](https://github.com/MWANGIANITAWAMBUI)
